@@ -4,7 +4,7 @@ Updated on the 20th of February 2025.
 
 ## Project Title
 
-Data Wrangling Challenge, Software Engineer - for Datopian
+Data Wrangling
 
 ## Project Description
 
